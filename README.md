@@ -37,12 +37,6 @@ Off the clock: Transformers (yes, the handle), Marvel, Warhammer and board games
 #### 👾 Every dot is a day of commits
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jeRodimusPrime/jeRodimusPrime/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jeRodimusPrime/jeRodimusPrime/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man eating my GitHub contribution graph" src="https://raw.githubusercontent.com/jeRodimusPrime/jeRodimusPrime/output/pacman-contribution-graph.svg">
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jeRodimusPrime/jeRodimusPrime/output/burrow-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jeRodimusPrime/jeRodimusPrime/output/burrow-contribution-graph.svg">
   <img alt="A wombat digging through my GitHub contribution graph" src="https://raw.githubusercontent.com/jeRodimusPrime/jeRodimusPrime/output/burrow-contribution-graph.svg">
